@@ -1,0 +1,28 @@
+name: flow_matching
+channels:
+  - pytorch
+  - conda-forge
+  - nvidia
+dependencies:
+  - python=3.10
+  - pytorch>=2.0.0
+  - pytorch-cuda==11.8
+  - cudatoolkit==11.8   # 补充：显式指定CUDA运行时，避免conda自动升级
+  - astra-toolbox>=2.1.0  # 关键：加入ASTRA，装GPU版
+  - matplotlib
+  - jupyter
+  - numpy
+  - pip
+  - tqdm
+  - pip:
+    - pre-commit
+    - black==22.6.0
+    - usort==1.0.4
+    - ufmt==2.3.0
+    - flake8==7.0.0
+    - ipykernel
+    - torchdiffeq
+    - scikit-learn
+    - pydoclint
+    - coverage
+    - odl

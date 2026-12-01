@@ -1,0 +1,2 @@
+Looking in indexes: https://download.pytorch.org/whl/cu118
+Requirement already satisfied: torch in /home/lqg/anaconda3/envs/FM_MAR/lib/python3.10/site-packages (2.5.1)
